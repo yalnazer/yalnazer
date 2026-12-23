@@ -1,21 +1,14 @@
 # Hi, I'm Yousef (Joe) 👋
 
-I'm building my journey into Software Engineering and AI Engineering through continuous learning and hands-on projects.
+I'm learning software engineering and AI engineering through hands-on projects.
 
-Based in Al-Khobar, Saudi Arabia, with a professional background in SaaS, Fintech, POS solutions, business development, and operations.
+Based in Al-Khobar, Saudi Arabia, with a professional background in SaaS, fintech, POS solutions, business development, and operations.
 
-## 🎯 My Direction
+## 🎯 Direction
 
-My goal is to become an AI Software Engineer, focusing on:
+My goal is to become an AI Software Engineer, building practical AI-powered applications, LLM solutions, AI agents, and full-stack products.
 
-- AI Software Engineering
-- Agentic AI & Autonomous Agents
-- LLM Applications
-- Retrieval-Augmented Generation (RAG)
-- Model Context Protocol (MCP)
-- Full-Stack AI Applications
-
-I'm currently developing my engineering foundations and working toward these areas through practical projects.
+I'm particularly interested in RAG, MCP, and agentic systems as I develop my engineering foundations.
 
 ## 🚀 Current Project
 
@@ -23,45 +16,26 @@ I'm currently developing my engineering foundations and working toward these are
 
 An Arabic-first technology and automotive news platform.
 
-**Current Progress:**
-- Monorepo architecture established.
-- CI pipeline configured.
-- Local PostgreSQL environment set up.
-- Working toward the first web application.
-
-## 🛠️ My Development Approach
-
-I use AI coding tools and agents as development assistants throughout my learning and building process.
-
-My focus is on:
-
-- Understanding the code, not just generating it.
-- Learning software engineering fundamentals.
-- Reviewing and debugging AI-generated code.
-- Building practical projects from idea to implementation.
-- Developing the ability to independently build and maintain software.
+- **In place:** Monorepo setup, CI pipeline, and local PostgreSQL environment.
+- **Next:** Building the first web application.
+- **Not built yet:** AI features.
 
 ## 📚 Currently Learning
 
-- Programming fundamentals
+- Programming and software engineering fundamentals
 - Python
-- Software Engineering
-- AI Engineering
-- LLM APIs and integrations
-- AI Agents and Agentic Systems
-- Backend and Full-Stack Development
+- LLM APIs and AI application development
 
-## 💻 Technologies I'm Working With
+## 🛠️ How I Work
+
+I use AI coding tools and agents as development assistants. My focus is on understanding, reviewing, and debugging the code they produce, while developing the skills to build and maintain software independently.
+
+## 💻 Used in My Project
 
 TypeScript · Git · GitHub · pnpm · Turborepo · GitHub Actions · Docker · PostgreSQL
 
-These represent technologies I'm learning and working with, not claims of professional expertise.
+I'm still developing my skills with these technologies; this isn't a claim of professional expertise.
 
-## 🤝 Connect With Me
+## 🤝 Connect
 
-- [LinkedIn](https://www.linkedin.com/in/ynazer)
-- [GitHub](https://github.com/yalnazer)
-
----
-
-*Learning, building, experimenting, and improving — one project at a time.*
+[LinkedIn](https://www.linkedin.com/in/ynazer)
