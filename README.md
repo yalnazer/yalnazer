@@ -53,7 +53,7 @@ My focus is on:
 
 ## 💻 Technologies I'm Working With
 
-TypeScript · Python · Git · GitHub · pnpm · Turborepo · GitHub Actions · Docker · PostgreSQL
+TypeScript · Git · GitHub · pnpm · Turborepo · GitHub Actions · Docker · PostgreSQL
 
 These represent technologies I'm learning and working with, not claims of professional expertise.
 
